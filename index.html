@@ -1,8 +1,43 @@
 <html>
-    <head>
-        <link rel="stylesheet" href="index.css">
-    </head>
-    <body>
-        <script src="index.js"></script>
-    </body>
+
+<head>
+    <link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+    <div class="container">
+
+        <!-- Top Rectangle -->
+        <div class="rectangle top">
+            <div id="app_name">Metric/Imperial Unit Conversion</div>
+            <label for="convert value"></label>
+            <input type="text" id="input_value" name="username">
+            <button id="convert_button" type="button">Convert</button>
+        </div>
+
+        <!-- Bottom Rectangle with Overlay -->
+        <div class="rectangle bottom">
+
+            <!-- 3 Smaller Overlay Rectangle with Text -->
+            <div class="overlay">
+                <div class="title_text">Length (Meter/Feet)</div>
+                <div class="paragraph_text" id="length_text"></div>
+            </div>
+
+            <div class="overlay">
+                <div class="title_text">Volume (Liters/Gallons)</div>
+                <div class="paragraph_text" id="volume_text"></div>
+            </div>
+
+            <div class="overlay">
+                <div class="title_text">Mass (Kilograms/Pounds)</div>
+                <div class="paragraph_text" id="mass_text"></div>
+            </div>
+
+        </div>
+
+    </div>
+    <script src="index.js"></script>
+</body>
+
 </html>

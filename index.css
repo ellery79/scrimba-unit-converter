@@ -1,3 +1,136 @@
-body {
-    margin: 0;
+/* Import the Inter font in weights 400 (regular) and 600 (semi-bold) */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap');
+
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.rectangle {
+    width: 550px;
+}
+
+.top {
+    height: 285px;
+    background-color: #6943FF;
+
+    /* AMENDED: Use Flexbox to handle the vertical layout */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    /* Centers the overlays horizontally */
+    justify-content: space-evenly;
+    /* Distributes vertical space equally between and around items */
+}
+
+/* Bottom rectangle acts as a container */
+.bottom {
+    height: 444px;
+    background-color: #F4F4F4;
+
+    /* AMENDED: Use Flexbox to handle the vertical layout */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    /* Centers the overlays horizontally */
+    justify-content: space-evenly;
+    /* Distributes vertical space equally between and around items */
+}
+
+/* Smaller rectangle overlay */
+.overlay {
+    /* AMENDED: Removed position: absolute; */
+    width: 500px;
+    height: 108.57px;
+    background-color: #FFFFFF;
+
+    /* Text styling */
+    display: flex;
+    flex-direction: column;
+    /* AMENDED: Stacks the title and paragraph vertically */
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+    font-weight: bold;
+    color: #333;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+
+
+.title_text {
+    font-family: 'Inter', sans-serif;
+    font-weight: 600;
+    font-size: 20px;
+    line-height: 20px;
+    letter-spacing: 0;
+    text-align: center;
+}
+
+.paragraph_text {
+    font-family: 'Inter', sans-serif;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 20px;
+    letter-spacing: 0;
+    text-align: center;
+
+    /* Adds a little space between the title and the paragraph */
+    margin-top: 4px;
+}
+
+#app_name {
+    font-family: 'Inter', sans-serif;
+    font-weight: 800;
+    font-size: 28px;
+    line-height: 38px;
+    letter-spacing: -0.03em;
+    text-align: center;
+    color: #FFFFFF;
+}
+
+#input_value {
+    width: 117px;
+    height: 83px;
+    background-color: #6943FF;
+    color: #FFFFFF;
+    border: 2px solid #B295FF;
+    border-radius: 5px;
+    /* text styling */
+    font-family: 'Inter', sans-serif;
+    font-weight: 800;
+    font-size: 58px;
+    line-height: 24.39px;
+    letter-spacing: 0;
+    text-align: center;
+}
+
+#convert_button {
+    width: 117px;
+    height: 42px;
+    color: #3D3D3D;
+    background-color: #FFFFFF;
+    border-radius: 5px;
+    border: none;
+
+    /* text styling */
+    font-family: 'Inter', sans-serif;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 24px;
+    letter-spacing: 0;
+
+    /* Ensures the cursor turns into a pointer finger when hovering */
+    cursor: pointer;
+
+    /* Tells the browser to smoothly animate any changes to the 'transform' property over 0.1 seconds */
+    transition: transform 0.1s ease-in-out;
+
+}
+
+/* This targets the button the exact moment it is clicked */
+#convert_button:active {
+    /* Scales the button down to 95% of its original size to simulate a button press */
+    transform: scale(0.95);
 }
